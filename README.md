@@ -1,5 +1,5 @@
 ### EX4 Implementation of Cluster and Visitor Segmentation for Navigation patterns
-### DATE: 
+### DATE: 24/10/2026
 ### AIM: 
 To implement Cluster and Visitor Segmentation for Navigation patterns in Python.
 ### Description:
